@@ -1,0 +1,61 @@
+{
+  "expo": {
+    "name": "SIMBING",
+    "slug": "SIMBING",
+    "version": "1.0.4",
+    "orientation": "portrait",
+    "icon": "./assets/images/simbing-logo-solid.png",
+    "scheme": "com.simbing.app",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.simbing.app",
+      "googleServicesFile": "./google-services.json",
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/simbing-logo-foreground.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/simbing-logo-solid.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/simbing-logo-solid.png",
+          "backgroundColor": "#FFFFFF",
+          "imageWidth": 160,
+          "resizeMode": "contain"
+        }
+      ],
+      "expo-secure-store",
+      "expo-notifications",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ],
+      "@react-native-google-signin/google-signin"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "15878c30-ab73-47f3-b42c-e2cd6e1465d0"
+      }
+    }
+  }
+}
